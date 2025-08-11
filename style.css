@@ -1,0 +1,49 @@
+.container{
+    height:500px;
+    width:600px;
+    border:2px solid black;
+    display:flex;
+    background:burlywood;
+    margin:auto;
+}
+.img{
+    height:300px;
+    width:200px;
+}
+.regform{
+    height:700px;
+    width:300px;
+    padding-left:30px;
+}
+h2{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style:italic;
+    font-size:30px;
+    /* text-shadow */
+}
+#s,#u{
+    color:red;
+}
+.btn{
+    margin-top:25px;
+    display:flex;
+    justify-content:space-evenly;
+
+}
+a{
+    text-decoration:none;
+    color:black;
+    font-weight: bolder;
+}
+#btn1{
+    height:30px;
+    width:100px;
+    background:green;
+    border: 2px solid white;
+    border-radius:50px;
+}
+#btn2{
+    padding-top:5px;
+    padding-top:5px;
+    
+}
